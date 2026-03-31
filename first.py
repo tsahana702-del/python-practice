@@ -1,0 +1,9 @@
+a=12
+n=19
+print(a+n)#31
+print(a/n)#0.6315
+print(a*n)#228
+print(a-n)#-7
+print(a//n)#1
+print(a%n)#1
+print(a**n)#3.1947*10^20
